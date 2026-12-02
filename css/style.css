@@ -1,0 +1,47 @@
+:root {
+  --color-link: #ce1126;
+  --color-secondary: #006847;
+  --color-bg: #ffecd1;
+  --width-content: 700px;
+}
+
+body {
+  border-top: 50px solid;
+  border-color: #ce1126;
+}
+
+header {
+  padding-bottom: 1rem;
+}
+
+h1 {
+  color: var(--color-link);
+  font-size: 2.75rem;
+  margin-bottom: 0;
+}
+
+header p {
+  color: var(--color-secondary);
+  font-weight: bold;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+main h2 {
+  background: #fff;
+  font-size: 1.25rem;
+  margin: 1.5rem 0 0;
+  padding: 1rem 1.25rem 0.25rem;
+}
+
+main h2 + p {
+  background: #fff;
+  color: #444;
+  margin: 0;
+  padding: 0 1.25rem 1rem;
+  width: auto;
+}
+
+footer {
+  text-align: center;
+}
